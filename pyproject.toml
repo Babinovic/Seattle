@@ -7,7 +7,13 @@ authors = [
     { name = "Al Dan", email = "alain.danet@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.2",
+    "missingno>=0.5.2",
+    "pandas>=3.1.2",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.15.0",
+]
 
 [project.scripts]
 seattle = "seattle:main"
